@@ -1,0 +1,8 @@
+db.properties
+target/
+build/
+lib/*.jar
+exports/
+*.class
+.idea/
+.vscode/
