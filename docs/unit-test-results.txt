@@ -1,0 +1,17 @@
+PASS: integer amount
+PASS: paise amount
+PASS: zero rejected
+PASS: negative rejected
+PASS: fractional paise rejected
+PASS: scientific notation rejected
+PASS: exact decimal addition
+PASS: withdraw full balance
+PASS: insufficient funds
+PASS: overflow rejected
+PASS: random salt
+PASS: valid password
+PASS: wrong password
+PASS: bad hash rejected
+PASS: CSV export
+PASS: CSV overwrite blocked
+16 unit checks passed.
